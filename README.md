@@ -1,9 +1,37 @@
-The project implements a three-qubit GHZ state using Python and Qiskit. Three qubits are initialized in the |000⟩ state. A Hadamard gate is applied to the first qubit to create an equal superposition. Two Controlled-NOT (CNOT) gates are subsequently applied to entangle the three qubits.
+# Three-Qubit GHZ State Using Qiskit
 
-This produces the GHZ state:
+## Project Overview
+This project demonstrates three-qubit quantum entanglement by creating a Greenberger–Horne–Zeilinger (GHZ) state using Qiskit.
+
+## Objective
+To construct and simulate a three-qubit GHZ circuit and observe its measurement outcomes.
+
+## Technologies Used
+- Python
+- Qiskit
+- Qiskit Aer
+- Matplotlib
+- Google Colab
+
+## Quantum Circuit
+The circuit uses:
+- Hadamard gate (H)
+- Controlled-NOT gates (CNOT)
+- Measurement operations
+
+## Expected Result
+The ideal GHZ state is:
 
 (|000⟩ + |111⟩) / √2
 
-The circuit is executed using the Qiskit Aer quantum simulator with 1,024 measurement shots. The measurement results are collected and visualized using a histogram. The expected outcomes in an ideal simulation are 000 and 111, each with approximately 50% probability.
+The simulator should produce only `000` and `111` measurement outcomes.
 
-The project demonstrates qubits, superposition, Hadamard gates, CNOT gates, quantum entanglement and quantum measurement.
+## Execution
+The notebook can be opened and executed using Google Colab.
+
+## AI Assistance Disclosure
+ChatGPT was used for guidance with code generation, implementation, explanations and project documentation. The project code and simulation results were checked during execution.
+
+## Author
+Ananthu C S
+Easwari Engineering College
